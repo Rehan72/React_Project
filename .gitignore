@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+bun.lockbase
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# Lock files in all subdirectories
+**/bun.lock
+**/pnpm-lock.yaml
+**/yarn.lock
+**/package-lock.json
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Embedded git repositories (submodules) - exclude all directories with .git
+Bun_projects/
+SolarFE/
+asw-portal-ui/
+bun/HMS/
+elib-dashboard/
+graphQl_project/Bun/MVMS/
+marriage-manegement-system/
+pnpm\ Projcet/P_P2/
+projcet-0/
+rehanul-Full-Stack-portfolio/
+rehanul-portfolio/
+surveytemplate/
+tanstack-query-weather-app/

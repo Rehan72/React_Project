@@ -1,0 +1,269 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+/* Modern color palette with better contrast and aesthetics */
+:root {
+  --radius: 1rem;
+  
+  /* Light mode - refined modern palette */
+  --background: oklch(0.98 0.02 220);
+  --foreground: oklch(0.15 0.05 220);
+  --card: oklch(0.95 0.03 220);
+  --card-foreground: oklch(0.15 0.05 220);
+  --popover: oklch(0.95 0.03 220);
+  --popover-foreground: oklch(0.15 0.05 220);
+  --primary: oklch(0.65 0.15 255);
+  --primary-foreground: oklch(0.98 0.02 220);
+  --secondary: oklch(0.9 0.05 220);
+  --secondary-foreground: oklch(0.25 0.05 220);
+  --muted: oklch(0.92 0.03 220);
+  --muted-foreground: oklch(0.5 0.08 220);
+  --accent: oklch(0.88 0.08 180);
+  --accent-foreground: oklch(0.25 0.05 220);
+  --destructive: oklch(0.65 0.2 15);
+  --border: oklch(0.85 0.04 220);
+  --input: oklch(0.92 0.03 220);
+  --ring: oklch(0.65 0.15 255);
+  
+  /* Chart colors for better visual hierarchy */
+  --chart-1: oklch(0.7 0.15 200);
+  --chart-2: oklch(0.65 0.15 255);
+  --chart-3: oklch(0.6 0.2 150);
+  --chart-4: oklch(0.8 0.1 280);
+  --chart-5: oklch(0.75 0.15 25);
+  
+  /* Sidebar colors */
+  --sidebar: oklch(0.95 0.03 220);
+  --sidebar-foreground: oklch(0.15 0.05 220);
+  --sidebar-primary: oklch(0.65 0.15 255);
+  --sidebar-primary-foreground: oklch(0.98 0.02 220);
+  --sidebar-accent: oklch(0.92 0.03 220);
+  --sidebar-accent-foreground: oklch(0.25 0.05 220);
+  --sidebar-border: oklch(0.85 0.04 220);
+  --sidebar-ring: oklch(0.65 0.15 255);
+}
+
+.dark {
+  /* Dark mode - sophisticated dark palette */
+  --background: oklch(0.08 0.02 220);
+  --foreground: oklch(0.92 0.03 220);
+  --card: oklch(0.12 0.03 220);
+  --card-foreground: oklch(0.92 0.03 220);
+  --popover: oklch(0.12 0.03 220);
+  --popover-foreground: oklch(0.92 0.03 220);
+  --primary: oklch(0.7 0.15 255);
+  --primary-foreground: oklch(0.08 0.02 220);
+  --secondary: oklch(0.18 0.04 220);
+  --secondary-foreground: oklch(0.88 0.03 220);
+  --muted: oklch(0.15 0.03 220);
+  --muted-foreground: oklch(0.6 0.08 220);
+  --accent: oklch(0.2 0.05 180);
+  --accent-foreground: oklch(0.88 0.03 220);
+  --destructive: oklch(0.7 0.2 15);
+  --border: oklch(0.25 0.05 220);
+  --input: oklch(0.18 0.04 220);
+  --ring: oklch(0.7 0.15 255);
+  
+  /* Chart colors for dark mode */
+  --chart-1: oklch(0.6 0.15 200);
+  --chart-2: oklch(0.7 0.15 255);
+  --chart-3: oklch(0.5 0.2 150);
+  --chart-4: oklch(0.65 0.1 280);
+  --chart-5: oklch(0.75 0.15 25);
+  
+  /* Sidebar colors for dark mode */
+  --sidebar: oklch(0.12 0.03 220);
+  --sidebar-foreground: oklch(0.92 0.03 220);
+  --sidebar-primary: oklch(0.7 0.15 255);
+  --sidebar-primary-foreground: oklch(0.08 0.02 220);
+  --sidebar-accent: oklch(0.15 0.03 220);
+  --sidebar-accent-foreground: oklch(0.88 0.03 220);
+  --sidebar-border: oklch(0.25 0.05 220);
+  --sidebar-ring: oklch(0.7 0.15 255);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  
+  body {
+    @apply bg-background text-foreground antialiased;
+    background-image: 
+      radial-gradient(circle at 20% 50%, oklch(0.7 0.15 255 / 0.03) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, oklch(0.6 0.2 180 / 0.03) 0%, transparent 50%),
+      radial-gradient(circle at 40% 80%, oklch(0.8 0.1 280 / 0.03) 0%, transparent 50%);
+    min-height: 100vh;
+  }
+  
+  .dark body {
+    background-image: 
+      radial-gradient(circle at 20% 50%, oklch(0.7 0.15 255 / 0.05) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, oklch(0.6 0.2 180 / 0.05) 0%, transparent 50%),
+      radial-gradient(circle at 40% 80%, oklch(0.8 0.1 280 / 0.05) 0%, transparent 50%);
+  }
+}
+
+@layer components {
+  /* Glass morphism effects */
+  .glass {
+    @apply backdrop-blur-xl bg-white/10 dark:bg-white/5;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .glass-card {
+    @apply backdrop-blur-2xl bg-white/60 dark:bg-slate-900/60;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 
+      0 8px 32px rgba(0, 0, 0, 0.1),
+      inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  }
+  
+  /* Modern button styles */
+  .btn-primary {
+    @apply bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 
+           text-white font-medium px-6 py-3 rounded-xl shadow-lg shadow-blue-500/25
+           transition-all duration-200 ease-out
+           hover:shadow-xl hover:shadow-blue-500/30 hover:scale-[1.02]
+           active:scale-[0.98];
+  }
+  
+  .btn-secondary {
+    @apply bg-white/80 dark:bg-slate-800/80 backdrop-blur-sm
+           border border-white/20 dark:border-slate-700/50
+           text-slate-700 dark:text-slate-200 font-medium px-4 py-2 rounded-lg
+           transition-all duration-200 ease-out
+           hover:bg-white/90 dark:hover:bg-slate-800/90
+           hover:shadow-md hover:scale-[1.02] active:scale-[0.98];
+  }
+  
+  /* Modern input styles */
+  .input-modern {
+    @apply bg-white/80 dark:bg-slate-800/80 backdrop-blur-sm
+           border border-slate-200/60 dark:border-slate-700/60
+           text-slate-900 dark:text-slate-100 placeholder:text-slate-500
+           px-4 py-3 rounded-xl
+           transition-all duration-200 ease-out
+           focus:bg-white dark:focus:bg-slate-800/90
+           focus:border-blue-400 dark:focus:border-blue-500
+           focus:ring-2 focus:ring-blue-400/20 dark:focus:ring-blue-500/20
+           focus:outline-none;
+  }
+  
+  /* Modern card animations */
+  .card-hover {
+    @apply transition-all duration-300 ease-out
+           hover:shadow-xl hover:shadow-slate-900/10 dark:hover:shadow-slate-900/20
+           hover:-translate-y-1 hover:scale-[1.01];
+  }
+  
+  /* Drag and drop animations */
+  .drag-overlay {
+    @apply shadow-2xl shadow-blue-500/25 dark:shadow-blue-400/25
+           rotate-2 scale-105 z-50;
+  }
+  
+  .drop-zone {
+    @apply border-2 border-dashed border-blue-400/60 dark:border-blue-500/60
+           bg-blue-50/50 dark:bg-blue-950/30
+           transition-all duration-200 ease-out;
+  }
+}
+
+@layer utilities {
+  /* Animation utilities */
+  .animate-fade-in {
+    animation: fadeIn 0.3s ease-out;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  
+  .animate-scale-in {
+    animation: scaleIn 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  
+  .animate-bounce-gentle {
+    animation: bounceGentle 0.6s ease-in-out;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { 
+    opacity: 0; 
+    transform: translateY(20px);
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from { 
+    opacity: 0; 
+    transform: scale(0.95);
+  }
+  to { 
+    opacity: 1; 
+    transform: scale(1);
+  }
+}
+
+@keyframes bounceGentle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}

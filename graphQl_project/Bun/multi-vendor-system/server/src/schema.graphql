@@ -1,0 +1,44 @@
+scalar DateTime
+
+
+enum Role { SUPER_ADMIN ORG_ADMIN USER }
+
+
+type User {
+id: ID!
+name: String!
+email: String!
+role: Role!
+orgId: ID
+createdAt: DateTime!
+}
+
+
+type Organization {
+id: ID!
+name: String!
+createdBy: ID!
+createdAt: DateTime!
+}
+
+
+type Query {
+me: User
+organizations: [Organization!]!
+usersByOrg(orgId: ID!): [User!]!
+}
+
+
+type Mutation {
+registerSuperAdmin(name: String!, email: String!, password: String!): String!
+login(email: String!, password: String!): String!
+createOrganization(name: String!): Organization!
+createOrgAdmin(orgId: ID!, name: String!, email: String!, password: String!): User!
+createUser(orgId: ID!, name: String!, email: String!, password: String!): User!
+}
+
+
+# Subscriptions (optional)
+type Subscription {
+userCreated(orgId: ID!): User!
+}

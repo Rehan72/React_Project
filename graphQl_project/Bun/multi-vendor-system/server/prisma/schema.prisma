@@ -1,0 +1,35 @@
+generator client {
+provider = "prisma-client-js"
+}
+
+
+datasource db {
+provider = "postgresql"
+}
+
+
+model User {
+id String @id @default(cuid())
+name String
+email String @unique
+password String
+role Role
+orgId String?
+createdById String?
+createdAt DateTime @default(now())
+}
+
+
+model Organization {
+id String @id @default(cuid())
+name String
+createdBy String
+createdAt DateTime @default(now())
+}
+
+
+enum Role {
+SUPER_ADMIN
+ORG_ADMIN
+USER
+}

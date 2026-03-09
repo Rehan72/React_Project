@@ -1,0 +1,368 @@
+/* Global Theme Application */
+.theme-default,
+.theme-scaled,
+.theme-mono {
+  color-scheme: light dark;
+}
+
+.theme-default {
+  /* Default theme uses standard spacing and styling */
+}
+
+.theme-scaled {
+  /* Scaled theme uses larger spacing and rounded corners */
+  --radius: 0.75rem;
+}
+
+.theme-mono {
+  /* Mono theme uses minimal spacing and sharp corners */
+  --radius: 0.25rem;
+}
+
+/* Color Scheme Variables */
+.color-blue {
+  --primary: oklch(0.55 0.20 240);
+  --primary-foreground: oklch(0.98 0.002 240);
+  --accent: oklch(0.65 0.15 240);
+  --accent-foreground: oklch(0.15 0.005 240);
+}
+
+.color-green {
+  --primary: oklch(0.55 0.20 140);
+  --primary-foreground: oklch(0.98 0.002 140);
+  --accent: oklch(0.65 0.15 140);
+  --accent-foreground: oklch(0.15 0.005 140);
+}
+
+.color-amber {
+  --primary: oklch(0.55 0.20 80);
+  --primary-foreground: oklch(0.98 0.002 80);
+  --accent: oklch(0.65 0.15 80);
+  --accent-foreground: oklch(0.15 0.005 80);
+}
+
+.color-rose {
+  --primary: oklch(0.55 0.20 350);
+  --primary-foreground: oklch(0.98 0.002 350);
+  --accent: oklch(0.65 0.15 350);
+  --accent-foreground: oklch(0.15 0.005 350);
+}
+
+.color-purple {
+  --primary: oklch(0.55 0.20 300);
+  --primary-foreground: oklch(0.98 0.002 300);
+  --accent: oklch(0.65 0.15 300);
+  --accent-foreground: oklch(0.15 0.005 300);
+}
+
+.color-orange {
+  --primary: oklch(0.55 0.20 50);
+  --primary-foreground: oklch(0.98 0.002 50);
+  --accent: oklch(0.65 0.15 50);
+  --accent-foreground: oklch(0.15 0.005 50);
+}
+
+.color-teal {
+  --primary: oklch(0.55 0.20 180);
+  --primary-foreground: oklch(0.98 0.002 180);
+  --accent: oklch(0.65 0.15 180);
+  --accent-foreground: oklch(0.15 0.005 180);
+}
+
+/* Dark mode adjustments for each color scheme - OVERRIDDEN BY MODE CLASSES */
+.dark.color-blue {
+  --background: oklch(0.147 0.004 240);
+  --foreground: oklch(0.985 0.001 240);
+  --muted: oklch(0.268 0.007 240);
+  --muted-foreground: oklch(0.709 0.01 240);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+}
+
+/* Mode-specific color overrides - Higher specificity */
+.mode-light {
+  --background: oklch(0.98 0.002 0) !important;
+  --foreground: oklch(0.15 0.005 0) !important;
+  --muted: oklch(0.95 0.002 0) !important;
+  --muted-foreground: oklch(0.55 0.005 0) !important;
+  --border: oklch(0.90 0.002 0) !important;
+  --input: oklch(0.95 0.002 0) !important;
+  --card: oklch(1.0 0 0) !important;
+  --card-foreground: oklch(0.15 0.005 0) !important;
+  --popover: oklch(1.0 0 0) !important;
+  --popover-foreground: oklch(0.15 0.005 0) !important;
+}
+
+.mode-dark {
+  --background: oklch(0.10 0.002 0) !important;
+  --foreground: oklch(0.95 0.002 0) !important;
+  --muted: oklch(0.15 0.002 0) !important;
+  --muted-foreground: oklch(0.70 0.002 0) !important;
+  --border: oklch(0.20 0.002 0) !important;
+  --input: oklch(0.15 0.002 0) !important;
+  --card: oklch(0.12 0.002 0) !important;
+  --card-foreground: oklch(0.95 0.002 0) !important;
+  --popover: oklch(0.12 0.002 0) !important;
+  --popover-foreground: oklch(0.95 0.002 0) !important;
+}
+
+.dark.color-green {
+  --background: oklch(0.147 0.004 140);
+  --foreground: oklch(0.985 0.001 140);
+  --muted: oklch(0.268 0.007 140);
+  --muted-foreground: oklch(0.709 0.01 140);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+}
+
+.dark.color-amber {
+  --background: oklch(0.147 0.004 80);
+  --foreground: oklch(0.985 0.001 80);
+  --muted: oklch(0.268 0.007 80);
+  --muted-foreground: oklch(0.709 0.01 80);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+}
+
+.dark.color-rose {
+  --background: oklch(0.147 0.004 350);
+  --foreground: oklch(0.985 0.001 350);
+  --muted: oklch(0.268 0.007 350);
+  --muted-foreground: oklch(0.709 0.01 350);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+}
+
+.dark.color-purple {
+  --background: oklch(0.147 0.004 300);
+  --foreground: oklch(0.985 0.001 300);
+  --muted: oklch(0.268 0.007 300);
+  --muted-foreground: oklch(0.709 0.01 300);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+}
+
+.dark.color-orange {
+  --background: oklch(0.147 0.004 50);
+  --foreground: oklch(0.985 0.001 50);
+  --muted: oklch(0.268 0.007 50);
+  --muted-foreground: oklch(0.709 0.01 50);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+}
+
+.dark.color-teal {
+  --background: oklch(0.147 0.004 180);
+  --foreground: oklch(0.985 0.001 180);
+  --muted: oklch(0.268 0.007 180);
+  --muted-foreground: oklch(0.709 0.01 180);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+}
+
+/* Theme-specific styling adjustments */
+.theme-scaled {
+  --sidebar-width: 18rem;
+  --header-height: 4rem;
+}
+
+.theme-mono {
+  --sidebar-width: 14rem;
+  --header-height: 3rem;
+}
+
+/* Responsive adjustments for themes */
+@media (max-width: 768px) {
+  .theme-scaled {
+    --sidebar-width: 16rem;
+  }
+
+  .theme-mono {
+    --sidebar-width: 12rem;
+  }
+}
+
+/* Ensure all text elements inherit theme colors */
+.theme-default *,
+.theme-scaled *,
+.theme-mono * {
+  color: inherit;
+}
+
+/* Theme transition animations */
+.theme-default,
+.theme-scaled,
+.theme-mono,
+.color-blue,
+.color-green,
+.color-amber,
+.color-rose,
+.color-purple,
+.color-orange,
+.color-teal {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Global theme application to body and html */
+html.theme-default,
+html.theme-scaled,
+html.theme-mono {
+  color-scheme: light dark;
+}
+
+body.theme-default,
+body.theme-scaled,
+body.theme-mono {
+  background-color: var(--background) !important;
+  color: var(--foreground) !important;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100vh;
+}
+
+/* Ensure body has proper background in all modes */
+body.mode-light {
+  background-color: var(--background) !important;
+}
+
+body.mode-dark {
+  background-color: var(--background) !important;
+}
+
+/* Ensure all elements inherit theme colors properly */
+.theme-default *,
+.theme-scaled *,
+.theme-mono * {
+  color: inherit;
+}
+
+/* HTML element styling for better theme application */
+html {
+  background-color: var(--background);
+  color: var(--foreground);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+html.mode-light {
+  background-color: var(--background) !important;
+  color: var(--foreground) !important;
+}
+
+html.mode-dark {
+  background-color: var(--background) !important;
+  color: var(--foreground) !important;
+}
+
+/* Color Mode Classes */
+.mode-light {
+  color-scheme: light;
+  --background: oklch(0.98 0.002 0);
+  --foreground: oklch(0.15 0.005 0);
+  --muted: oklch(0.95 0.002 0);
+  --muted-foreground: oklch(0.55 0.005 0);
+  --border: oklch(0.90 0.002 0);
+  --input: oklch(0.95 0.002 0);
+  --card: oklch(1.0 0 0);
+  --card-foreground: oklch(0.15 0.005 0);
+  --popover: oklch(1.0 0 0);
+  --popover-foreground: oklch(0.15 0.005 0);
+}
+
+.mode-dark {
+  color-scheme: dark;
+  --background: oklch(0.10 0.002 0);
+  --foreground: oklch(0.95 0.002 0);
+  --muted: oklch(0.15 0.002 0);
+  --muted-foreground: oklch(0.70 0.002 0);
+  --border: oklch(0.20 0.002 0);
+  --input: oklch(0.15 0.002 0);
+  --card: oklch(0.12 0.002 0);
+  --card-foreground: oklch(0.95 0.002 0);
+  --popover: oklch(0.12 0.002 0);
+  --popover-foreground: oklch(0.95 0.002 0);
+}
+
+.mode-auto {
+  color-scheme: light dark;
+  /* Auto mode inherits from system preference */
+}
+
+/* Font Family Classes */
+.font-inter {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+}
+
+.font-roboto {
+  font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+}
+
+.font-poppins {
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+}
+
+.font-source-code-pro {
+  font-family: 'Source Code Pro', 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas, 'Courier New', monospace;
+}
+
+.font-playfair-display {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+}
+
+/* Text Color Temperature Classes */
+.text-auto {
+  /* Automatic text color based on theme */
+}
+
+.text-warm {
+  --foreground: oklch(0.45 0.02 35);
+  --muted-foreground: oklch(0.55 0.01 35);
+}
+
+.text-cool {
+  --foreground: oklch(0.35 0.02 240);
+  --muted-foreground: oklch(0.45 0.01 240);
+}
+
+.text-neutral {
+  --foreground: oklch(0.40 0.005 0);
+  --muted-foreground: oklch(0.50 0.002 0);
+}
+
+/* Dark mode text color adjustments */
+.dark.text-warm {
+  --foreground: oklch(0.90 0.01 35);
+  --muted-foreground: oklch(0.70 0.005 35);
+}
+
+.dark.text-cool {
+  --foreground: oklch(0.92 0.01 240);
+  --muted-foreground: oklch(0.72 0.005 240);
+}
+
+.dark.text-neutral {
+  --foreground: oklch(0.88 0.002 0);
+  --muted-foreground: oklch(0.68 0.001 0);
+}
+
+/* Dropdown animations */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-in {
+  animation: fade-in 0.15s ease-out;
+}
+
+.fade-in-0 {
+  animation-fill-mode: both;
+}
+
+.zoom-in-95 {
+  animation-name: fade-in;
+}
